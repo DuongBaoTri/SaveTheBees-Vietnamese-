@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Loài Ong - Save The Bees</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:900|Ubuntu:700" rel="stylesheet">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./styleindex.css">
+  <script defer src="https://use.fontawesome.com/releases/v5.5.0/js/all.js"></script>
+</head>
+
+<body>
+
+  <!-- ============ HEADER: Thanh navigation đa dạng (có dropdown thuần CSS) ============ -->
+  <header class="white-section">
+    <div class="container-fluid">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#title">🐝 SaveTheBees</a>
+
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#title">Trang chủ</a>
+            </li>
+
+            <!-- Dropdown menu CHỈ DÙNG CSS (:hover), không cần JS -->
+            <li class="nav-item dropdown-css">
+              <a class="nav-link" href="#tim-hieu">Tìm hiểu ▾</a>
+              <ul class="dropdown-menu-css">
+                <li><a href="#dac-diem">Đặc điểm loài ong</a></li>
+                <li><a href="#vai-tro">Vai trò sinh thái</a></li>
+                <li><a href="#nguy-co">Nguy cơ tuyệt chủng</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="index2.html" target="_blank" rel="noopener noreferrer">Hành động</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">Liên hệ</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <!-- ============ HERO: thể hiện ý tưởng "Nếu ngày mai chúng biến mất?" ============ -->
+      <div id="title" class="bee-hero">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="bee-icon">🐝</span>
+            <h3 class="sub-title">ONG</h3>
+            <h1 class="big-heading">Nếu ngày mai<br>chúng biến mất thì sao?</h1>
+            <a href="#chuoi-anh-huong" class="btn btn-explore">Khám phá</a>
+          </div>
+          <div class="hero-image-wrap">
+            <img class="hero-image" src="images/tieu%20de.png" alt="Ong và môi trường">
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ============ CHUỖI ẢNH HƯỞNG: nội dung độc đáo, sáng tạo ============ -->
+  <section id="chuoi-anh-huong" class="white-section">
+    <div class="container-fluid">
+      <h2>Một mắt xích nhỏ, cả hệ sinh thái thay đổi</h2>
+      <div class="chain-row">
+        <div class="chain-item">
+          <img src="images/ong.jpg" alt="Ong" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%;">
+          <p>Ong</p>
+        </div>
+        <div class="chain-arrow"></div>
+        <div class="chain-item">
+          <img src="images/ong thu phan.jpg" alt="Thụ phấn" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%;">
+          <p>Thụ phấn</p>
+        </div>
+        <div class="chain-arrow"></div>
+        <div class="chain-item">
+          <img src="images/cay trong.jpg" alt="Cây trồng" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%;">
+          <p>Cây trồng</p>
+        </div>
+        <div class="chain-arrow"></div>
+        <div class="chain-item">
+          <img src="images/thuc an.jpg" alt="Thức ăn" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%;">
+          <p>Thức ăn</p>
+        </div>
+        <div class="chain-arrow"></div>
+        <div class="chain-item">
+          <img src="images/moi truong.jpg" alt="Môi trường" style="width: 100px; height: 100px; object-fit: cover; border-radius: 50%;">
+          <p>Hệ sinh thái</p>
+        </div>
+      </div>
+      <h2 class="closing-question">"Một sinh vật nhỏ bé có thể giữ một vai trò lớn đến mức nào?"</h2>
+    </div>
+  </section>
+
+
+  <!-- ============ ĐẶC ĐIỂM: feature-box, hover tiêu đề ============ -->
+  <section id="dac-diem" class="colored-section">
+    <div class="container-fluid">
+      <h2>Đặc Điểm Loài Ong</h2>
+      <div class="row">
+        <div class="feature-box col-lg-4">
+          <i class="fas fa-eye fa-4x myColor"></i>
+          <h3 class="feature-title">Thị giác đặc biệt</h3>
+          <p id="features-p">Ong có thể nhìn thấy tia cực tím, giúp chúng định vị hoa dễ dàng hơn.</p>
+        </div>
+        <div class="feature-box col-lg-4">
+          <i class="fas fa-users fa-4x myColor"></i>
+          <h3 class="feature-title">Sống theo bầy đàn</h3>
+          <p id="features-p">Một tổ ong có thể chứa từ 20.000 đến 80.000 cá thể, phân công lao động rõ ràng.</p>
+        </div>
+        <div class="feature-box col-lg-4">
+          <i class="fas fa-route fa-4x myColor"></i>
+          <h3 class="feature-title">Điệu nhảy giao tiếp</h3>
+          <p id="features-p">Ong thợ dùng "waggle dance" để chỉ đường cho đồng loại đến nguồn hoa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ VAI TRÒ SINH THÁI: card, zoom ảnh khi hover (thay cho click vì không dùng JS) ============ -->
+  <section id="vai-tro" class="white-section">
+    <div class="container-fluid">
+      <h2>Vai Trò Của Ong Trong Tự Nhiên</h2>
+      <p id="features-p">Nhấn/di chuột vào từng thẻ để phóng to hình minh hoạ.</p>
+
+      <div class="row">
+        <div class="role-col col-lg-4 col-md-6">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Thụ Phấn</h3></div>
+            <div class="card-body">
+              <img class="zoomable-img" src="images/thu phan.jpg" alt="ong thụ phấn">
+              <p id="features-p">Hơn 75% cây trồng lương thực trên thế giới phụ thuộc một phần vào thụ phấn từ ong.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-col col-lg-4 col-md-6">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Đa Dạng Sinh Học</h3></div>
+            <div class="card-body">
+              <img class="zoomable-img" src="images/ong và hoa.jpg" alt="ong và hoa">
+              <p id="features-p">Ong giúp duy trì sự đa dạng của thực vật hoang dã trong tự nhiên.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="role-col col-lg-4">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Chuỗi Thức Ăn</h3></div>
+            <div class="card-body">
+              <img class="zoomable-img" src="images/thuc an.jpg" alt="chuỗi thức ăn">
+              <p id="features-p">Nếu ong biến mất, hàng loạt loài động vật ăn quả và hạt cũng bị ảnh hưởng.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ NGUY CƠ TUYỆT CHỦNG ============ -->
+  <section id="nguy-co" class="colored-section">
+    <div class="container-fluid">
+      <h2>Nguy Cơ Tuyệt Chủng</h2>
+      <div class="row">
+        <div class="feature-box col-lg-6">
+          <i class="fas fa-spray-can fa-3x myColor"></i>
+          <h3 class="feature-title">Thuốc trừ sâu</h3>
+          <p id="features-p">Hoá chất nông nghiệp làm suy giảm hệ miễn dịch và khả năng định hướng của ong.</p>
+        </div>
+        <div class="feature-box col-lg-6">
+          <i class="fas fa-temperature-high fa-3x myColor"></i>
+          <h3 class="feature-title">Biến đổi khí hậu</h3>
+          <p id="features-p">Nhiệt độ thay đổi thất thường làm lệch mùa hoa nở so với chu kỳ sinh sản của ong.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ HÀNH ĐỘNG (thay phần pricing gốc) ============ -->
+  <section id="hanh-dong" class="white-section">
+    <div class="container-fluid">
+      <h2>Bạn Có Thể Làm Gì?</h2>
+      <div class="row">
+        <div class="role-col col-lg-4 col-md-6">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Tại nhà</h3></div>
+            <div class="card-body">
+              <img class="action-img" src="images/no pesticide.png" alt="Không dùng thuốc trừ sâu">
+              <p id="features-p">Trồng hoa bản địa, hạn chế thuốc trừ sâu trong vườn.</p>
+            </div>
+          </div>
+        </div>
+        <div class="role-col col-lg-4 col-md-6">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Cộng đồng</h3></div>
+            <div class="card-body">
+              <img class="action-img" src="images/Bao ton ong.png" alt="Bảo tồn ong">
+              <p id="features-p">Ủng hộ mật ong nội địa, tham gia dự án bảo tồn ong hoang dã.</p>
+            </div>
+          </div>
+        </div>
+        <div class="role-col col-lg-4">
+          <div class="card the-shadow">
+            <div class="card-header the-shadow"><h3>Lan toả</h3></div>
+            <div class="card-body">
+              <img class="action-img" src="images/Lan toa.png" alt="Lan toả">
+              <p id="features-p">Chia sẻ thông tin để nhiều người hiểu vai trò quan trọng của loài ong.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="footer" class="colored-section">
+    <a href="https://www.facebook.com" class="a btn"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com" class="a btn"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.gmail.com" class="a btn"><i class="fas fa-envelope-square"></i></a>
+    <br><br>
+    <p id="features-p">© Dự án tìm hiểu về loài Ong</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+/* ================= BẢNG MÀU MỚI (Image 3) ================= */
+:root {
+  --sky-blue:    #E6F4FF;  /* background chính */
+  --light-blue:  #C7E9FF;  /* background phụ / section */
+  --mint-green:  #A8D5BA;  /* điểm nhấn thiên nhiên */
+  --soft-green:  #6EBF92;  /* nút, icon */
+  --lavender:    #7E6EE8;  /* CTA, hover nổi bật */
+  --slate-gray:  #4B5563;  /* chữ chính */
+  --white:       #FFFFFF;
+}
+
+body {
+  font-family: 'Ubuntu', 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  background-color: var(--sky-blue);
+  color: var(--slate-gray);
+  text-align: center;
+}
+h1, h2, h3 {
+  font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1.5;
+}
+.white-section  { background-color: var(--white); padding: 5% 8%; }
+.garden-section { background-color: var(--light-blue); padding: 5% 8%; }
+.footer-section { background-color: var(--slate-gray); color: var(--white); padding: 3%; }
+#features-p { color: var(--slate-gray); font-weight: 300; }
+
+
+/* ================= NAVBAR (Thanh navigation) ================= */
+.navbar { padding: 20px 8%; background-color: var(--white); }
+.navbar-brand { color: var(--lavender) !important; font-weight: bold; font-size: 1.6rem; }
+.nav-link {
+  position: relative;
+  color: var(--slate-gray) !important;
+  transition: color 0.3s ease;
+}
+/* hiệu ứng hover tiêu đề: gạch chân lavender */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%; bottom: -4px;
+  width: 0%; height: 2px;
+  background-color: var(--lavender);
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+.nav-link:hover::after { width: 80%; }
+.nav-link:hover { color: var(--lavender) !important; }
+
+
+/* ================= PHẦN 1: HERO — Floating Bee + Button Hover ================= */
+.hero-section {
+  padding: 8% 10%;
+  background-color: var(--sky-blue);
+}
+/* Ong bay nhẹ lên xuống liên tục */
+.bee-float {
+  font-size: 4rem;
+  display: inline-block;
+  animation: floatBee 2.5s ease-in-out infinite;
+}
+@keyframes floatBee {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-18px) rotate(6deg); }
+}
+.hero-desc { font-size: 1.2rem; margin: 20px auto; max-width: 600px; }
+
+/* nút đổi màu + phóng to nhẹ khi hover */
+.btn-cta {
+  display: inline-block;
+  background-color: var(--lavender);
+  color: var(--white);
+  padding: 14px 34px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.btn-cta:hover {
+  background-color: var(--soft-green);
+  color: var(--white);
+  transform: scale(1.08);
+}
+
+
+/* ================= PHẦN 2: 6 HÀNH ĐỘNG — Card Hover + Image Zoom ================= */
+.action-col { padding: 2%; }
+.action-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  height: 100%;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+/* card nâng nhẹ khi hover */
+.action-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 30px rgba(126,110,232,0.25);
+}
+.img-wrap { overflow: hidden; border-radius: 10px; margin-bottom: 15px; }
+.img-wrap img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+/* ảnh phóng to một chút khi hover vào card */
+.action-card:hover .img-wrap img {
+  transform: scale(1.12);
+}
+.action-card h3 { font-size: 1.2rem; color: var(--soft-green); }
+
+
+/* ================= PHẦN 3: BEE-FRIENDLY GARDEN — Hover hiện tooltip ================= */
+.garden-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 40px;
+}
+.garden-item {
+  position: relative;
+  cursor: pointer;
+  width: 150px;
+}
+.garden-icon {
+  font-size: 3rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.garden-item:hover .garden-icon { transform: scale(1.2); }
+
+/* Hộp thông tin ẩn, chỉ hiện khi hover vào item — thay cho dạng click phức tạp */
+.tooltip-box {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  width: 200px;
+  background-color: var(--slate-gray);
+  color: var(--white);
+  font-size: 0.85rem;
+  padding: 12px;
+  border-radius: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 5;
+}
+.garden-item:hover .tooltip-box {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
+
+
+/* ================= PHẦN 5: TÌNH NGUYỆN — Form đăng ký ================= */
+.volunteer-section {
+  background-color: var(--light-blue);
+  padding: 5% 10%;
+}
+
+.volunteer-form {
+  max-width: 700px;
+  margin: 40px auto 0;
+  background-color: var(--white);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+/* 2 cột trên desktop, tự xuống hàng trên mobile nhờ flex-wrap (đáp ứng đa thiết bị) */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.form-group {
+  flex: 1 1 45%;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.form-group.full-width { flex: 1 1 100%; }
+
+.form-group label {
+  font-weight: 700;
+  color: var(--slate-gray);
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+/* Input/select/textarea đồng bộ style + hiệu ứng focus nổi bật (thay hover vì đây là form) */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 14px;
+  border: 2px solid var(--light-blue);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--slate-gray);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--lavender);
+  box-shadow: 0 0 0 3px rgba(126,110,232,0.2);
+}
+
+.volunteer-form .btn-cta {
+  display: block;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin-top: 10px;
+}
+
+/* Responsive: form gọn lại thành 1 cột trên màn hình nhỏ */
+@media (max-width: 768px) {
+  .form-group { flex: 1 1 100%; }
+  .volunteer-form { padding: 25px; }
+}
+
+
+/* ================= FOOTER ================= */
+.a { color: var(--white); font-size: 1.3rem; margin: 0 10px; }
+.a:hover { color: var(--mint-green); }
+
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1028px) {
+  .garden-row { gap: 25px; }
+  .tooltip-box { width: 160px; font-size: 0.8rem; }
+}
