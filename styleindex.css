@@ -90,10 +90,11 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-left: -500px;
+  margin-left: 0;
 }
 .hero-image {
-  width: 420px;
+  width: min(42vw, 520px);
+  max-width: 520px;
   height: auto;
   object-fit: contain;
   display: block;
@@ -246,7 +247,7 @@
     justify-content: center;
   }
   .hero-image {
-    width: 80%;
+    width: min(72vw, 420px);
     max-width: 420px;
     height: auto;
   }
@@ -254,7 +255,7 @@
 }
 
 @media (max-width: 400px) {
-  .hero-image { width: 90%; max-width: 320px; }
+  .hero-image { width: min(88vw, 320px); max-width: 320px; }
   .big-heading { font-size: 1.6rem; }
   .bee-icon { font-size: 3rem; }
 }
