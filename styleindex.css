@@ -10,7 +10,7 @@
 .white-section    { background-color: var(--cream); color: var(--charcoal); padding: 20px 0; }
 
 
-/* ================= NAVBAR: nền Cream #FFF8E7 + chữ Charcoal #292A24 ================= */
+/* ================= THANH NAVIGATION: logo + menu chính ================= */
 .navbar {
   padding: 0 0 2rem;
   background-color: var(--cream);
@@ -21,6 +21,7 @@
   font-size: 1.8rem;
 }
 
+/* link trong thanh navigation */
 .nav-link {
   position: relative;
   color: var(--charcoal) !important;
@@ -28,7 +29,7 @@
 }
 
 
-/* hiệu ứng hover tiêu đề: gạch chân Honey Yellow */
+/* hiệu ứng hover trên menu: gạch chân vàng dưới chữ */
 .nav-link::after {
   content: "";
   position: absolute;
@@ -42,7 +43,7 @@
 .nav-link:hover { color: var(--honey-brown) !important; }
 
 
-/* Dropdown menu */
+/* ================= DROPDOWN MENU================= */
 .dropdown-css { position: relative; }
 .dropdown-menu-css {
   display: none;
@@ -176,6 +177,7 @@
 }
 .closing-question { color: var(--sage-green); }
 
+/* ================= RESPONSIVE: mobile nhỏ (≤576px) ================= */
 @media (max-width: 576px) {
   .chain-row {
     display: flex;
@@ -221,12 +223,12 @@
   }
 }
 
-/* Reduce vertical padding on very small screens so sections remain compact */
+/* ================= RESPONSIVE: rất nhỏ (≤420px) ================= */
 @media (max-width: 420px) {
   .colored-section, .white-section { padding: 28px 0; }
 }
 
-/* Make hero section responsive on tablets and phones */
+/* ================= RESPONSIVE: tablet & mobile (≤768px) ================= */
 @media (max-width: 768px) {
   .hero-content {
     flex-direction: column;
@@ -254,6 +256,7 @@
   .big-heading { font-size: 2.2rem; }
 }
 
+/* ================= RESPONSIVE: điện thoại rất nhỏ (≤400px) ================= */
 @media (max-width: 400px) {
   .hero-image { width: min(88vw, 320px); max-width: 320px; }
   .big-heading { font-size: 1.6rem; }
@@ -265,7 +268,7 @@
 .myColor:hover { color: var(--honey-brown); }
 
 
-/* VAI TRÒ ONG & HÌNH ẢNH */
+/* ================= HÌNH ẢNH ZOOM KHI HOVER CHUỘT ================= */
 img {
   max-width: 100%;
   display: block;
@@ -299,6 +302,7 @@ img {
   gap: 8px;
 }
 
+/* ảnh phóng to nhẹ khi hover chuột */
 .zoomable-img,
 .action-img {
   width: 100%;

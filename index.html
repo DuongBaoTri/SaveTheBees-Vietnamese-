@@ -14,8 +14,10 @@
 <body>
 
   <!-- ============ HEADER: Thanh navigation đa dạng (có dropdown thuần CSS) ============ -->
+  <!-- Bootstrap được dùng ở đây cho layout và navbar -->
   <header class="white-section">
     <div class="container-fluid">
+      <!-- Bootstrap: navbar + responsive collapse -->
       <nav class="navbar navbar-expand-lg navbar-dark">
         <a class="navbar-brand" href="#title">🐝 SaveTheBees</a>
 
@@ -29,7 +31,7 @@
               <a class="nav-link" href="#title">Trang chủ</a>
             </li>
 
-            <!-- Dropdown menu CHỈ DÙNG CSS (:hover), không cần JS -->
+            <!-- Dropdown menu  -->
             <li class="nav-item dropdown-css">
               <a class="nav-link" href="#tim-hieu">Tìm hiểu ▾</a>
               <ul class="dropdown-menu-css">
@@ -106,6 +108,7 @@
   <section id="dac-diem" class="colored-section">
     <div class="container-fluid">
       <h2>Đặc Điểm Loài Ong</h2>
+      <!-- Bootstrap: grid 3 cột trên màn hình lớn -->
       <div class="row">
         <div class="feature-box col-lg-4">
           <i class="fas fa-eye fa-4x myColor"></i>
@@ -127,12 +130,13 @@
   </section>
 
 
-  <!-- ============ VAI TRÒ SINH THÁI: card, zoom ảnh khi hover (thay cho click vì không dùng JS) ============ -->
+  <!-- ============ VAI TRÒ SINH THÁI: card, zoom ảnh khi hover  ============ -->
   <section id="vai-tro" class="white-section">
     <div class="container-fluid">
       <h2>Vai Trò Của Ong Trong Tự Nhiên</h2>
       <p id="features-p">Nhấn/di chuột vào từng thẻ để phóng to hình minh hoạ.</p>
 
+      <!-- Bootstrap: grid responsive cho 3 card -->
       <div class="row">
         <div class="role-col col-lg-4 col-md-6">
           <div class="card the-shadow">
@@ -172,6 +176,7 @@
   <section id="nguy-co" class="colored-section">
     <div class="container-fluid">
       <h2>Nguy Cơ Tuyệt Chủng</h2>
+      <!-- Bootstrap: 2 cột trên desktop -->
       <div class="row">
         <div class="feature-box col-lg-6">
           <i class="fas fa-spray-can fa-3x myColor"></i>
@@ -192,6 +197,7 @@
   <section id="hanh-dong" class="white-section">
     <div class="container-fluid">
       <h2>Bạn Có Thể Làm Gì?</h2>
+      <!-- Bootstrap: grid 3 cột cho các hành động -->
       <div class="row">
         <div class="role-col col-lg-4 col-md-6">
           <div class="card the-shadow">
